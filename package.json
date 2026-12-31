@@ -88,7 +88,7 @@
     "sharp": "^0.35.5",
     "stylus": "^0.64.0",
     "svelte": "^5.57.0",
-    "tailwindcss": "^4.3.3",
+    "tailwindcss": "^4.3.5",
     "takumi-js": "^2.13.3",
     "tsx": "^4.23.13",
     "typescript": "^6.0.3",
